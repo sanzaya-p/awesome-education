@@ -33,6 +33,8 @@ __Tools__ contains services, apps, references, and specific tools that help lear
 - [Office Suites](#office-suites)
 
 ### Classroom/Course Management
+
+* [AshuTeacher](https://ashuteacher.vercel.app) - AI Voice Blackboard, 195-country cascading syllabus academy (KG to Doctoral), PDF/photo exam paper solver, 6-milestone Project, Thesis & Research Studio with live AI Viva Defense, and 3D spaced-repetition flashcards in 100+ languages.
 - [Casper Focus](http://www.jamfsoftware.com/products/casper-focus/) - _Paid part of [JAMF Casper Suite](http://www.jamfsoftware.com/products/casper-suite/)_ __iOS__ - Teacher focused Mobile Device Management tool. Allows a teacher to lock a students iOS device down to a single app or webpage, can prompt them to AirPlay, or clear a passcode if needed.
 - [Schoology](https://www.schoology.com) - _Free, paid administrative tools_  __Web, iOS__ - Learning Management System including assignment turn-in and comments, quizzes, and gradebook.
 - [iTunes U](http://www.apple.com/education/ipad/itunes-u/) - __iOS__
